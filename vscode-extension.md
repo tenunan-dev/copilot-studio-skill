@@ -13,7 +13,7 @@ The extension is generally available (GA). Docs:
 - Clone: https://learn.microsoft.com/en-us/microsoft-copilot-studio/visual-studio-code-extension-clone-agent
 - Edit: https://learn.microsoft.com/en-us/microsoft-copilot-studio/visual-studio-code-extension-edit-agent-components
 - Sync: https://learn.microsoft.com/en-us/microsoft-copilot-studio/visual-studio-code-extension-synchronization
-- Repo: https://github.com/microsoft/vscode-copilotstudio
+- Repo: https://github.com/microsoft/vscode-copilotstudio (latest release v1.10.19, Nov 16, 2026: workflow visualization and context-menu actions; sync exposed as the `Microsoft.Agents.CopilotStudio.Sync` NuGet package; agent and standalone workflow copying with identity remapping; improved environment-variable sync/reattachment with conflict-aware merging and explicit overwrite approvals)
 - Marketplace: https://marketplace.visualstudio.com/items?itemName=ms-CopilotStudio.vscode-copilotstudio
 
 ## What it is and why
@@ -23,8 +23,6 @@ The extension brings Copilot Studio agent authoring (standard harness) into VS C
 Key capabilities: agent cloning, YAML editing (IntelliSense), component management (knowledge sources, files, tools, topics, triggers, Azure Bot Service skills), sync (preview/get/apply), and creating/updating agents in a Dataverse environment.
 
 Typical use cases: IDE-based agent development instead of the web UI; large agents (dozens of topics/tools) where text search and fast navigation beat web navigation; team collaboration via Git with pull-request review; agent-driven development with GitHub Copilot or Claude Code editing the YAML.
-
-**November 2026 (Microsoft Ignite 2026) additions**: developers can build and edit Copilot Studio agents locally with artifacts backed by GitHub repositories, and the **Copilot Studio CLI and Copilot Studio MCP are in public preview**, giving developers and their AI coding assistants access to Copilot Studio components (Microsoft Copilot harness, tools, models). See https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new
 
 ## Setup
 
@@ -100,7 +98,7 @@ Workflow rhythm: Preview at session start and every 30–60 minutes (or before m
 ## Related developer tooling
 
 - **Copilot Studio MCP** connects VS Code and similar tools to Copilot Studio for create/test/deploy/monitor flows beyond the extension.
-- **microsoft/skills-for-copilot-studio** (GitHub): downloadable skills for AI coding agents (GitHub Copilot CLI, Claude Code, etc.) to author/edit Copilot Studio agent YAML with schema validation and templates, including `copilot-studio:author`, `copilot-studio:manage`, `copilot-studio:test`, and `copilot-studio:advisor` skills. Repo: https://github.com/microsoft/skills-for-copilot-studio
+- **microsoft/skills-for-copilot-studio** (GitHub): downloadable skills for AI coding agents (GitHub Copilot CLI, Claude Code, etc.) to author/edit Copilot Studio agent YAML with schema validation and templates, including `copilot-studio:author`, `copilot-studio:manage`, `copilot-studio:test`, and `copilot-studio:advisor` skills (for standard-harness agents; the repo README points GitHub Copilot harness makers to the separate Microsoft Copilot Studio Plugin). Repo: https://github.com/microsoft/skills-for-copilot-studio
 
 ## Part 2 — Power Platform Tools extension (Dataverse, solutions, environments)
 
