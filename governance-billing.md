@@ -15,6 +15,7 @@ Key page: https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-an
   - Control image rendering and embedded URLs in agent responses, per environment or environment group.
   - DLP policies for connectors used as tools.
   - Environment-level agent telemetry export to Azure Application Insights (preview).
+  - Sharing controls for agents with embedded maker credentials (Nov 2026): per environment, warn makers about unsafe credential use or block applicable sharing/publishing paths; not retroactive.
 - **Data handling**: agent geographic boundaries; note external models may require data processing/storage outside your organization's geographic boundaries.
 - **Privacy statements**: configurable privacy statement link shown at the start of agent conversations (preview).
 - **Agent inventory**: inventory, secure, and manage agents org-wide with role-based access and cost management.
@@ -24,14 +25,14 @@ Key page: https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-an
 
 ### 1. Copilot Credits (usage-based) — Microsoft Copilot harness and Customer Conversation harness
 
-- Copilot Credits measure usage of agents, workflows, and apps powered by these harnesses, including building, testing, and evaluating. Per-workflow Copilot Credit usage is visible to makers (November 2026).
-- Running apps built in Copilot Studio and Copilot Cowork (Frontier) is included with Power Apps Premium user licenses subject to existing request limits; usage beyond the limits and AI runtime (agents, Work IQ APIs) consume Copilot Credits (October 2026 Power Platform Licensing Guide).
+- Copilot Credits measure usage of agents, workflows, and apps powered by these harnesses, including building, testing, and evaluating.
 - Purchase/management: Power Platform admin center, via pay-as-you-go (linked to an Azure subscription; pay monthly for actual use) or one-year prepaid Copilot Credit packs.
 - Monitor per-agent consumption on the agent's Monitor page in Copilot Studio, with activity/outcome breakdown when available.
 - Estimation: Copilot Credits estimator; guide: "Copilot Credits Guide".
 - Overview: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/billing-credit-overview
 - Buy/manage: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/billing-manage-buy-credits
 - Related usage-based billing across Copilot: https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits
+- **Copilot Managed Runtime (GA Nov 2026)**: Microsoft-managed hosting/execution for apps regardless of where they were built (Copilot Studio, Copilot/Cowork, Copilot Code, CLI, or external tools). Running an app requires a Power Apps Premium license or a Copilot Credits spending policy that includes Copilot Managed Runtime (0.1 credits per API call). Power Apps use rights included with Microsoft 365 or Dynamics 365, and Microsoft 365 Copilot licenses alone, do not qualify. Copilot Studio environment-level credit allocation covers building but not app runtime. Copilot Code is expected to be GA in December 2026 (usage-based; requires a spending policy).
 
 ### 2. Capacity model (per-message) — standard harness
 

@@ -1,6 +1,6 @@
 # Snapshot: Notable Changes from Official What's New (2026)
 
-Recorded from https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new and the Power Platform docs as of November 2026. Releases roll out over several days. Always re-check the What's New page and Roadmap for current status.
+Recorded from https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new and the Power Platform docs as of December 2026. Releases roll out over several days. Always re-check the What's New page and Roadmap for current status.
 
 ## Power Platform notes (2026)
 
@@ -8,7 +8,7 @@ Recorded from https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-n
 - Dataverse for Teams environments are deprecated; use standard environments.
 - Unmanaged developer environments (incl. classic Power Apps Developer Plan environments) are deprecated; Developer Plan now provisions managed developer environments.
 - Managed environments recommended for at-scale governance; environment groups for bulk policy management.
-- Power Platform Licensing Guide current edition: October 2026.
+- Power Platform Licensing Guide current edition: October 2026 (verify whether a newer edition has been published before quoting rates).
 
 ## Developer tooling (2026)
 
@@ -18,11 +18,16 @@ Recorded from https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-n
 - **Dataverse MCP server**: GitHub Copilot in VS Code and Copilot CLI can connect to a Dataverse environment at `{instance URL}/api/mcp` (GA) or `/api/mcp_preview` (preview), enabled per environment by admins.
 - **Power Platform Tools** VS Code extension remains the recommended Power Platform CLI (pac) install, with auto-updates and authentication profile management.
 
-## November 2026 (weekly check)
+## November 2026
 
-- **VS Code extension v1.10.19** (released Nov 16, 2026): improved workflow visualization and workflow context-menu actions; sync NuGet package renamed to `Microsoft.Agents.CopilotStudio.Sync`; improved standalone workflow sync with LSP end-to-end tests; agent and standalone workflow copying with identity remapping; improved environment-variable sync and reattachment with conflict-aware merging and explicit overwrite approvals; security fix preventing Azure DevOps token disclosure in workflow logs; improved conflict warnings for custom connector and prompt sync (https://github.com/microsoft/vscode-copilotstudio/releases).
-- **skills-for-copilot-studio** repo: README now points makers of GitHub Copilot harness agents to the new Microsoft Copilot Studio Plugin; latest commit activity (Oct 27, 2026) is tooling/security hardening, no new authoring skills (https://github.com/microsoft/skills-for-copilot-studio).
-- No new entries on the Copilot Studio What's New page since October 2026; the Power Platform Licensing Guide remains the October 2026 edition; Copilot Credits model unchanged.
+- **Task agents**: use task agents with Microsoft Copilot harness agents to delegate focused research, analysis, or review without creating a separate connected agent for each assignment.
+- **Memory GA** for Copilot-harness agents: carry preferences, corrections, and context into later conversations (GA rolling out; may still be preview in some regions).
+- **Apps creation GA**: create apps by describing business needs in natural language, refine through conversation, then publish and share; apps follow admin-set data and sharing policies.
+- **Teams Phone Agent integration GA**: connect voice agents (Customer Conversation harness or standard harness) to Teams Phone Agent for specialized call workflows with seamless handoff; Japan is now a supported region on the standard harness.
+- **Success criteria for inline agents (preview)**: define success criteria for inline agents in workflows, review individual run results, track pass rates over time.
+- **Sharing controls for agents with embedded maker credentials**: per environment, warn makers about unsafe credential use or block applicable sharing/publishing paths (not retroactive).
+- **Model retirement waves (message center)**: from 12 November 2026, standard-harness agents on GPT-4.1, GPT-4.1 Mini, GPT-5 Chat, GPT-5 Auto, or GPT-5 Reasoning move to "GPT Chat Latest". From 2 December 2026, prompts in Power Apps, Power Automate, and Copilot Studio on older GPT, Claude, and Grok models (e.g., GPT-4.1/5 chat, Claude Sonnet 4.6, Claude Opus 4.6, Grok 4.1 Fast) migrate to newer models.
+- **Copilot Managed Runtime GA** (announced at Microsoft Ignite, Nov 17, 2026): Microsoft-managed hosting/execution for apps regardless of where they were built. Running an app requires a Power Apps Premium license or a Copilot Credits spending policy that includes Copilot Managed Runtime (0.1 credits per API call); Microsoft 365 E3/E5 Power Apps use rights and Microsoft 365 Copilot licenses do not qualify. Copilot Studio environment-level credit allocation covers building but not app runtime. Copilot Code is expected to be GA in December 2026 (usage-based, requires a spending policy).
 
 ## October 2026
 
