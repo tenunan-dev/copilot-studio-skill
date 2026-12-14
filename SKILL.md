@@ -9,7 +9,7 @@ description: |
 
 Microsoft Copilot Studio is Microsoft's graphical, low-code studio for building and managing AI-powered agents and workflows. It is one of the five Power Platform products (with Power Apps, Power Automate, Power BI, and Power Pages), all sharing Microsoft Dataverse as the data platform. Access Copilot Studio at https://copilotstudio.microsoft.com; build apps at https://make.powerapps.com; administer everything at https://admin.powerplatform.microsoft.com. Official docs: https://learn.microsoft.com/en-us/power-platform/
 
-Core facts as of the November 2026 documentation. Copilot Studio moved from a topic-only chatbot tool to a single studio combining agents, workflows, and apps. Three **harnesses** (runtimes) power everything you build:
+Core facts as of the December 2026 documentation. Copilot Studio moved from a topic-only chatbot tool to a single studio combining agents, workflows, and apps. Three **harnesses** (runtimes) power everything you build:
 
 1. **Microsoft Copilot harness** — reasoning-heavy, multistep business processes. Reasons from instructions, breaks goals into steps, calls tools, recovers from failures, creates/edits Word/Excel/PowerPoint/PDF files natively, supports skills and memory, runs tasks in a secure sandbox. Billed in Copilot Credits (usage-based).
 2. **Customer Conversation harness** (preview, Oct 2026) — customer-facing voice and chat, contact-center style. A primary agent works with specialized sub-agents, each with a human escalation path. Billed in Copilot Credits.
@@ -17,11 +17,12 @@ Core facts as of the November 2026 documentation. Copilot Studio moved from a to
 
 ## Building blocks
 
-- **Agents**: AI assistants that converse and complete tasks using instructions, knowledge, and tools. Can be created by describing them in plain language. Agents can get their own Microsoft Entra ID account, mailbox, and Teams presence (preview) to act proactively. Copilot-harness agents can delegate focused work to **task agents** (Nov 2026) and use **memory** (GA) to carry preferences and context across conversations.
+- **Agents**: AI assistants that converse and complete tasks using instructions, knowledge, and tools. Can be created by describing them in plain language. Agents can get their own Microsoft Entra ID account, mailbox, and Teams presence (preview) to act proactively.
 - **Workflows**: drag-and-drop automations where each step can reason and act; AI helps generate and validate end to end; built-in testing and human-in-the-loop.
 - **Agent flows**: established flow format native to Copilot Studio (similar authoring to Power Automate); standalone or attached to an agent as a tool.
-- **Apps** (GA as of Nov 2026): describe your business needs in natural language, refine through conversation, then publish and share; apps follow admin-set data and sharing policies.
-- **Skills**: reusable capability packages; can be shared across makers/organization via marketplace (preview); standard-harness topics can be rebuilt as skills or workflows during harness upgrade.
+- **Apps** (GA Nov 2026): app creation experience in Copilot Studio; describe business needs in natural language, refine through conversation, publish to the Copilot Managed Runtime host.
+- **Skills**: reusable capability packages; can be shared across makers/organization via marketplace (preview); standard-harness topics can be rebuilt as skills or workflows during harness upgrade. **Task agents** (Nov 2026) let a Microsoft Copilot harness agent delegate focused research, analysis, or review without a separate connected agent.
+- **Memory** (GA Nov 2026, rolling out): Copilot harness agents carry user preferences, corrections, and context across conversations.
 - **Topics**: standard harness conversation units with connected steps, questions, conditions.
 
 ## Harness selection
@@ -39,7 +40,7 @@ Knowledge sources: uploaded files (PDF/Word/Excel/PowerPoint), public websites, 
 
 ## Publishing and channels
 
-Microsoft channels: Microsoft Copilot app, Microsoft Teams, SharePoint (standard harness only). Web/app: demo website, custom web app via iframe, native apps via Direct Line. Preview channels: MCP client (agent as remote MCP server) and A2A client, authenticated with Microsoft Entra ID. Voice: real-time voice agents deployable across voice and digital messaging; Teams Phone Agent integration GA (Nov 2026) for Customer Conversation and standard harness voice agents, with Japan now supported on the standard harness. Contact center: Genesys, LivePerson, Salesforce, ServiceNow, Dynamics 365 Omnichannel (handoff via Microsoft 365 Agents SDK skill routed through Azure Bot Service). Note: no new WhatsApp agents via Azure Communication Services channel as of October 23, 2026.
+Microsoft channels: Microsoft Copilot app, Microsoft Teams, SharePoint (standard harness only). Web/app: demo website, custom web app via iframe, native apps via Direct Line. Preview channels: MCP client (agent as remote MCP server) and A2A client, authenticated with Microsoft Entra ID. Voice: real-time voice agents deployable across voice and digital messaging; Teams Phone Agent (GA) handles specialized call workflows with seamless handoff to Customer Conversation or standard harness voice agents (Japan supported on standard harness). Contact center: Genesys, LivePerson, Salesforce, ServiceNow, Dynamics 365 Omnichannel (handoff via Microsoft 365 Agents SDK skill routed through Azure Bot Service). Note: no new WhatsApp agents via Azure Communication Services channel as of October 23, 2026.
 
 ## Autonomous agents
 
@@ -47,14 +48,14 @@ Event triggers (preview) run agents autonomously on SharePoint events, incoming 
 
 ## Models
 
-Standard harness default: GPT-5.5 Chat; Claude Opus 4.8 GA; GPT-5.3 Chat preview. Model retirement waves (message center): from Nov 12, 2026 standard-harness agents on GPT-4.1/4.1 Mini/5 Chat/5 Auto/5 Reasoning move to "GPT Chat Latest"; from Dec 2, 2026 prompts on older GPT/Claude/Grok models migrate. Copilot harness: model dropdown, experimental models, external models possible (may process data outside your geography). Agents can stay on their current model up to 30 days after a default-model upgrade.
+Standard harness default: GPT-5.5 Chat; Claude Opus 4.8 GA; GPT-5.3 Chat preview. Copilot harness: model dropdown, experimental models, external models possible (may process data outside your geography). Agents can stay on their current model up to 30 days after a default-model upgrade.
 
 ## Governance, security, billing
 
 - Microsoft Entra Agent ID auto-created for every new agent since July 2026 (no opt-out).
 - Security audit logging flows through Microsoft Purview (agent invocations, tool calls, policy enforcement); DLP for Copilot Studio; sensitivity label inheritance; Power Platform admin center controls (restrict knowledge sources, image rendering/URLs, environment-level agent telemetry export to Azure Application Insights).
 - Microsoft Agent 365: observability/control plane for all agents (inventory, identity in Entra, Conditional Access, centralized management in Microsoft 365 admin center).
-- Billing: Microsoft Copilot and Customer Conversation harnesses use **Copilot Credits** (usage-based; pay-as-you-go via Azure subscription or prepaid packs, managed in Power Platform admin center; monitor per-agent consumption on the Monitor page). Standard harness uses the Copilot Studio capacity model. Licensing Guide (PDF): search "Microsoft Copilot Studio Licensing Guide" for current rates. Note (Nov 2026): **Copilot Managed Runtime** is GA; running an app requires Power Apps Premium or a Copilot Credits spending policy including Copilot Managed Runtime (0.1 credits per API call), regardless of where the app was built; Microsoft 365 E3/E5 Power Apps use rights and Microsoft 365 Copilot licenses do not qualify.
+- Billing: Microsoft Copilot and Customer Conversation harnesses use **Copilot Credits** (usage-based; pay-as-you-go via Azure subscription or prepaid packs, managed in Power Platform admin center; monitor per-agent consumption on the Monitor page). Standard harness uses the Copilot Studio capacity model. Licensing Guide (PDF): search "Microsoft Copilot Studio Licensing Guide" for current rates.
 - Analytics and evaluations: session analytics, custom metrics, test sets with a shared grader library, content safety test method (harmful-content thresholds), model upgrades.
 
 ## Power Platform family (details in `power-platform.md`, `power-apps.md`, `dataverse.md`, `power-automate.md`)
@@ -67,7 +68,7 @@ Standard harness default: GPT-5.5 Chat; Claude Opus 4.8 GA; GPT-5.3 Chat preview
 - **Power Fx**: the open-source, Excel-like low-code language across canvas apps, Dataverse formula columns, and more.
 - **AI Builder**: add prebuilt and custom AI models (document processing, prediction, extraction, text recognition) to Power Apps and Power Automate.
 - **Power Pages**: low-code external-facing websites securely backed by Dataverse.
-- **Licensing**: Power Apps per user plans (per app SKU no longer available to new customers through some channels from Jan 2, 2026); Power Automate per user/per flow; pay-as-you-go with Azure; Dataverse capacity (database, file, log); managed environments add-on; Copilot Credits for Copilot Studio harnesses. Always check the current Power Platform Licensing Guide (October 2026 edition) rather than quoting prices.
+- **Licensing**: Power Apps per user plans (per app SKU no longer available to new customers through some channels from Jan 2, 2026); Power Automate per user/per flow; pay-as-you-go with Azure; Dataverse capacity (database, file, log); managed environments add-on; Copilot Credits for Copilot Studio harnesses. Always check the current Power Platform Licensing Guide (November 2026 edition) rather than quoting prices.
 
 ## VS Code tooling (details in `vscode-extension.md`)
 
