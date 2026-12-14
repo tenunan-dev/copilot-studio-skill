@@ -54,7 +54,7 @@ The analytics product of the family; semantic models, reports, dashboards; integ
 
 ## Licensing
 
-Overview: https://learn.microsoft.com/en-us/power-platform/admin/pricing-billing-skus ; Licensing Guide (October 2026 edition PDF): https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Power-Platform-Licensing-Guide.pdf
+Overview: https://learn.microsoft.com/en-us/power-platform/admin/pricing-billing-skus ; Licensing Guide (November 2026 edition PDF): https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Power-Platform-Licensing-Guide.pdf
 
 Key points (verify against the current guide for prices):
 - **Power Apps**: per user plans for apps; per app SKU no longer available to new customers through some purchasing channels effective January 2, 2026 (existing customers keep entitlement during agreement term).

@@ -1,6 +1,6 @@
 # Governance, Security, and Billing
 
-Distilled from Microsoft Learn (November 2026). Rates and thresholds change; check the Licensing Guide and billing pages before quoting numbers.
+Distilled from Microsoft Learn (December 2026). Rates and thresholds change; check the Licensing Guide and billing pages before quoting numbers.
 
 ## Security and governance
 
@@ -15,7 +15,6 @@ Key page: https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-an
   - Control image rendering and embedded URLs in agent responses, per environment or environment group.
   - DLP policies for connectors used as tools.
   - Environment-level agent telemetry export to Azure Application Insights (preview).
-  - Sharing controls for agents with embedded maker credentials (Nov 2026): per environment, warn makers about unsafe credential use or block applicable sharing/publishing paths; not retroactive.
 - **Data handling**: agent geographic boundaries; note external models may require data processing/storage outside your organization's geographic boundaries.
 - **Privacy statements**: configurable privacy statement link shown at the start of agent conversations (preview).
 - **Agent inventory**: inventory, secure, and manage agents org-wide with role-based access and cost management.
@@ -32,7 +31,6 @@ Key page: https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-an
 - Overview: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/billing-credit-overview
 - Buy/manage: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/billing-manage-buy-credits
 - Related usage-based billing across Copilot: https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits
-- **Copilot Managed Runtime (GA Nov 2026)**: Microsoft-managed hosting/execution for apps regardless of where they were built (Copilot Studio, Copilot/Cowork, Copilot Code, CLI, or external tools). Running an app requires a Power Apps Premium license or a Copilot Credits spending policy that includes Copilot Managed Runtime (0.1 credits per API call). Power Apps use rights included with Microsoft 365 or Dynamics 365, and Microsoft 365 Copilot licenses alone, do not qualify. Copilot Studio environment-level credit allocation covers building but not app runtime. Copilot Code is expected to be GA in December 2026 (usage-based; requires a spending policy).
 
 ### 2. Capacity model (per-message) — standard harness
 
@@ -41,8 +39,11 @@ Key page: https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-an
 
 ### Licensing
 
-- Authoritative source: the current "Microsoft Copilot Studio Licensing Guide" PDF (published monthly-ish, e.g., April/June/August 2026 editions) — search for the latest edition. Covers purchase channels (MOSP, EA, MPSA, EAS, EES), pay-as-you-go Copilot Credit meter, and base/license requirements.
+- Authoritative source: the current "Microsoft Copilot Studio Licensing Guide" PDF (published monthly-ish; current editions November 2026 v2 / December 2026) — search for the latest edition. Covers purchase channels (MOSP, EA, MPSA, EAS, EES), pay-as-you-go Copilot Credit meter, and base/license requirements.
 - Do not quote exact per-message or per-credit prices from memory: they change with licensing guide editions.
+- **Apps (Nov 2026 GA)**: apps built in Copilot Studio publish to the Copilot Managed Runtime host (Microsoft-managed, Entra-authenticated). App authoring is billed in Copilot Credits (complexity + generation/iteration); hosting/runtime/management billed in Copilot Credits measured via API calls. Running these apps is included for Power Apps Premium users, subject to Premium request limits; usage above limits is billed at 0.1 Copilot Credits per API call (November 2026 Power Platform Licensing Guide). Apps can use Microsoft Fabric as a data backend (billed in Copilot Credits). Agentic authoring (building/updating Power Apps in Copilot Cowork) is not included in Power Apps licenses and is billed in Copilot Credits.
+- Power Platform Licensing Guide current edition: November 2026; Dynamics 365 Licensing Guide: November 2026.
+- **Business Application tools (including MCP) are generally available** (November 2026).
 
 ## Compliance disclaimers
 

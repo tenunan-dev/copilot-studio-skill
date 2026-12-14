@@ -8,7 +8,7 @@ Recorded from https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-n
 - Dataverse for Teams environments are deprecated; use standard environments.
 - Unmanaged developer environments (incl. classic Power Apps Developer Plan environments) are deprecated; Developer Plan now provisions managed developer environments.
 - Managed environments recommended for at-scale governance; environment groups for bulk policy management.
-- Power Platform Licensing Guide current edition: October 2026 (verify whether a newer edition has been published before quoting rates).
+- Power Platform Licensing Guide current edition: November 2026. Copilot Studio Licensing Guide current edition: December 2026 (November 2026 v2 also published).
 
 ## Developer tooling (2026)
 
@@ -20,14 +20,15 @@ Recorded from https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-n
 
 ## November 2026
 
-- **Task agents**: use task agents with Microsoft Copilot harness agents to delegate focused research, analysis, or review without creating a separate connected agent for each assignment.
-- **Memory GA** for Copilot-harness agents: carry preferences, corrections, and context into later conversations (GA rolling out; may still be preview in some regions).
-- **Apps creation GA**: create apps by describing business needs in natural language, refine through conversation, then publish and share; apps follow admin-set data and sharing policies.
-- **Teams Phone Agent integration GA**: connect voice agents (Customer Conversation harness or standard harness) to Teams Phone Agent for specialized call workflows with seamless handoff; Japan is now a supported region on the standard harness.
-- **Success criteria for inline agents (preview)**: define success criteria for inline agents in workflows, review individual run results, track pass rates over time.
-- **Sharing controls for agents with embedded maker credentials**: per environment, warn makers about unsafe credential use or block applicable sharing/publishing paths (not retroactive).
-- **Model retirement waves (message center)**: from 12 November 2026, standard-harness agents on GPT-4.1, GPT-4.1 Mini, GPT-5 Chat, GPT-5 Auto, or GPT-5 Reasoning move to "GPT Chat Latest". From 2 December 2026, prompts in Power Apps, Power Automate, and Copilot Studio on older GPT, Claude, and Grok models (e.g., GPT-4.1/5 chat, Claude Sonnet 4.6, Claude Opus 4.6, Grok 4.1 Fast) migrate to newer models.
-- **Copilot Managed Runtime GA** (announced at Microsoft Ignite, Nov 17, 2026): Microsoft-managed hosting/execution for apps regardless of where they were built. Running an app requires a Power Apps Premium license or a Copilot Credits spending policy that includes Copilot Managed Runtime (0.1 credits per API call); Microsoft 365 E3/E5 Power Apps use rights and Microsoft 365 Copilot licenses do not qualify. Copilot Studio environment-level credit allocation covers building but not app runtime. Copilot Code is expected to be GA in December 2026 (usage-based, requires a spending policy).
+- **Task agents** for Microsoft Copilot harness agents: delegate focused research, analysis, or review without creating a separate connected agent for each assignment.
+- **Success criteria for inline agents in workflows (preview)**: check whether an inline agent's work meets your goals, review individual run results, and track pass rates over time.
+- **Sharing controls for agents with embedded maker credentials**: admins can warn makers about unsafe credential use or block applicable sharing and publishing paths, per environment (not retroactive).
+- **Teams Phone Agent (GA)**: connect voice agents on the Customer Conversation or standard harness to Teams Phone Agent for specialized call workflows with seamless handoff; Japan now supported on the standard harness.
+- **Memory for Microsoft Copilot harness agents (GA)**: carries preferences, corrections, and context into later conversations (GA rolling out; may still be preview in some regions).
+- **Apps in Copilot Studio (GA)**: create apps by describing business needs in natural language, refine through conversation, then publish and share; apps follow environment data and sharing policies.
+- **Licensing**: apps built in Copilot Studio publish to the **Copilot Managed Runtime host** (GA), a Microsoft-managed, Entra-authenticated runtime for deploying, running, monitoring, and managing apps. App authoring is billed in Copilot Credits (by complexity and generation/iteration); hosting/runtime/management billed in Copilot Credits measured via API calls. Running these apps is included for Power Apps Premium users, subject to Premium request limits; usage above limits is billed at 0.1 Copilot Credits per API call (November 2026 Power Platform Licensing Guide). Apps on the Copilot Managed Runtime can use Microsoft Fabric as a data backend (billed in Copilot Credits). Agentic authoring (building/updating Power Apps in Copilot Cowork) is not included in Power Apps licenses and is billed in Copilot Credits.
+- **Business Application tools (including MCP) generally available** (November 2026).
+- Copilot Studio Licensing Guide editions: November 2026 (v2) and December 2026; Power Platform Licensing Guide: November 2026; Dynamics 365 Licensing Guide: November 2026.
 
 ## October 2026
 
