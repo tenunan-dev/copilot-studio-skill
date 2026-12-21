@@ -20,7 +20,9 @@ The extension is generally available (GA). Docs:
 
 The extension brings Copilot Studio agent authoring (standard harness) into VS Code: clone cloud agents to local YAML, edit with IntelliSense and validation, sync changes back, and use Git/PR workflows. Treat agents as first-class software artifacts: version them, review changes, promote across environments.
 
-Key capabilities: agent cloning, YAML editing (IntelliSense), component management (knowledge sources, files, tools, topics, triggers, Azure Bot Service skills), sync (preview/get/apply), and creating/updating agents in a Dataverse environment.
+Key capabilities: agent cloning, YAML editing (IntelliSense), component management (knowledge sources, files, tools, topics, triggers, Azure Bot Service skills), sync (preview/get/apply), and applying your agent definition to create a new agent or update an existing one in a Dataverse environment of your choice. A Sync SDK is published as the NuGet package `Microsoft.Agents.CopilotStudio.Sync` for programmatic sync workflows.
+
+Recent release highlights: v1.10.19 (Nov 2026) added agent and standalone workflow copying with identity remapping and conflict-aware environment-variable sync; v1.11.12 (Dec 2026) added deployment-scoped connection management (manage connections across environments without reattaching), support for voice-enabled agents, improved knowledge-file sync/conflict handling (keep local edits or accept cloud deletion), preserved unsupported/legacy cloud components during sync, and blocked cloning of managed agents.
 
 Typical use cases: IDE-based agent development instead of the web UI; large agents (dozens of topics/tools) where text search and fast navigation beat web navigation; team collaboration via Git with pull-request review; agent-driven development with GitHub Copilot or Claude Code editing the YAML.
 

@@ -24,7 +24,7 @@ Key page: https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-an
 
 ### 1. Copilot Credits (usage-based) — Microsoft Copilot harness and Customer Conversation harness
 
-- Copilot Credits measure usage of agents, workflows, and apps powered by these harnesses, including building, testing, and evaluating.
+- Copilot Credits measure usage of agents, workflows, and apps powered by these harnesses, including building, testing, and evaluating. For the Microsoft Copilot harness, natural-language authoring, previewing/testing, and generating/running agent evaluations all consume credits. For the Customer Conversation harness, agents consume credits based on conversation complexity and modality (digital, GenAI voice, premium voice). Standard-harness billing starts after publishing, unlike the Microsoft Copilot harness, which charges credits from the moment you start building.
 - Purchase/management: Power Platform admin center, via pay-as-you-go (linked to an Azure subscription; pay monthly for actual use) or one-year prepaid Copilot Credit packs.
 - Monitor per-agent consumption on the agent's Monitor page in Copilot Studio, with activity/outcome breakdown when available.
 - Estimation: Copilot Credits estimator; guide: "Copilot Credits Guide".
@@ -42,7 +42,7 @@ Key page: https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-an
 - Authoritative source: the current "Microsoft Copilot Studio Licensing Guide" PDF (published monthly-ish; current editions November 2026 v2 / December 2026) — search for the latest edition. Covers purchase channels (MOSP, EA, MPSA, EAS, EES), pay-as-you-go Copilot Credit meter, and base/license requirements.
 - Do not quote exact per-message or per-credit prices from memory: they change with licensing guide editions.
 - **Apps (Nov 2026 GA)**: apps built in Copilot Studio publish to the Copilot Managed Runtime host (Microsoft-managed, Entra-authenticated). App authoring is billed in Copilot Credits (complexity + generation/iteration); hosting/runtime/management billed in Copilot Credits measured via API calls. Running these apps is included for Power Apps Premium users, subject to Premium request limits; usage above limits is billed at 0.1 Copilot Credits per API call (November 2026 Power Platform Licensing Guide). Apps can use Microsoft Fabric as a data backend (billed in Copilot Credits). Agentic authoring (building/updating Power Apps in Copilot Cowork) is not included in Power Apps licenses and is billed in Copilot Credits.
-- Power Platform Licensing Guide current edition: November 2026; Dynamics 365 Licensing Guide: November 2026.
+- Power Platform Licensing Guide current edition: November 2026; Dynamics 365 Licensing Guide: November 2026. A dedicated **Copilot Credits Guide** (December 2026) covers Copilot Credit consumption across Copilot workloads (Cowork, Code, Autopilot, Chat, Teams Phone Agent, Copilot Studio, Copilot Managed Runtime, Microsoft Contact Center Intelligence, Business Applications).
 - **Business Application tools (including MCP) are generally available** (November 2026).
 
 ## Compliance disclaimers

@@ -18,6 +18,8 @@ A harness is the runtime between your design and the language model: it decides 
 
 Example fits: accounts payable (read invoices, match POs, route exceptions) → Microsoft Copilot harness; website chat agent with a phone number and human escalation → Customer Conversation harness; internal help desk answering common questions → standard harness.
 
+The Customer Conversation harness is **generally available** (announced in the November 2026 What's New; previously preview since October 2026). Customer Conversation agents consume Copilot Credits based on conversation complexity and modality (digital, GenAI voice, premium voice).
+
 ## Agents
 
 - Created by describing in plain language (natural-language build, preview: describe a business goal and Copilot Studio determines the right combination of agents and workflows, creating multiple assets in one session).

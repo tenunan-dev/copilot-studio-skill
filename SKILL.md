@@ -12,7 +12,7 @@ Microsoft Copilot Studio is Microsoft's graphical, low-code studio for building 
 Core facts as of the December 2026 documentation. Copilot Studio moved from a topic-only chatbot tool to a single studio combining agents, workflows, and apps. Three **harnesses** (runtimes) power everything you build:
 
 1. **Microsoft Copilot harness** — reasoning-heavy, multistep business processes. Reasons from instructions, breaks goals into steps, calls tools, recovers from failures, creates/edits Word/Excel/PowerPoint/PDF files natively, supports skills and memory, runs tasks in a secure sandbox. Billed in Copilot Credits (usage-based).
-2. **Customer Conversation harness** (preview, Oct 2026) — customer-facing voice and chat, contact-center style. A primary agent works with specialized sub-agents, each with a human escalation path. Billed in Copilot Credits.
+2. **Customer Conversation harness** (GA, announced November 2026) — customer-facing voice and chat, contact-center style. A primary agent works with specialized sub-agents, each with a human escalation path. Billed in Copilot Credits (consumption varies by conversation complexity and modality: digital, GenAI voice, premium voice).
 3. **Standard harness** — rule-based agents with *topics*, structured predictable conversations (formerly the "classic" Copilot Studio / Power Virtual Agents experience). Billed with the Copilot Studio capacity model (per-message packs), not credits.
 
 ## Building blocks

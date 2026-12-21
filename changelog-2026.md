@@ -8,7 +8,7 @@ Recorded from https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-n
 - Dataverse for Teams environments are deprecated; use standard environments.
 - Unmanaged developer environments (incl. classic Power Apps Developer Plan environments) are deprecated; Developer Plan now provisions managed developer environments.
 - Managed environments recommended for at-scale governance; environment groups for bulk policy management.
-- Power Platform Licensing Guide current edition: November 2026. Copilot Studio Licensing Guide current edition: December 2026 (November 2026 v2 also published).
+- Power Platform Licensing Guide current edition: November 2026. Copilot Studio Licensing Guide current edition: December 2026 (November 2026 v2 also published). A dedicated **Copilot Credits Guide** (December 2026) covers credit consumption rates across Copilot workloads.
 
 ## Developer tooling (2026)
 
@@ -17,6 +17,12 @@ Recorded from https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-n
 - Copilot Studio MCP lets VS Code and GitHub Copilot CLI create, test, deploy, and monitor agents from inside the tool.
 - **Dataverse MCP server**: GitHub Copilot in VS Code and Copilot CLI can connect to a Dataverse environment at `{instance URL}/api/mcp` (GA) or `/api/mcp_preview` (preview), enabled per environment by admins.
 - **Power Platform Tools** VS Code extension remains the recommended Power Platform CLI (pac) install, with auto-updates and authentication profile management.
+
+## December 2026
+
+- **Customer Conversation harness is generally available** (confirmed in the November 2026 What's New entry and the harnesses overview page): customer-facing agents over speech and chat with specialized sub-agents and human escalation paths. Billed in Copilot Credits; consumption varies by conversation complexity and modality (digital, GenAI voice, premium voice).
+- **Copilot Credits Guide (December 2026)**: new dedicated Microsoft guide for Copilot Credit consumption across Copilot workloads (Cowork, Code, Autopilot, Chat, Teams Phone Agent, Copilot Studio, Copilot Managed Runtime, Microsoft Contact Center Intelligence, Business Applications) — complements the Copilot Studio Licensing Guide.
+- **VS Code extension updates**: v1.10.19 (Nov 16, 2026) — agent and standalone workflow copying with identity remapping, improved environment-variable sync with conflict-aware merging, Sync NuGet package renamed to `Microsoft.Agents.CopilotStudio.Sync`; v1.11.12 (Dec 15, 2026) — deployment-scoped connection management across environments, support for voice-enabled agents, improved knowledge-file sync/conflict handling, blocked cloning of managed agents. Docs now also describe applying the agent definition to create a new agent or update an existing one in a chosen Dataverse environment.
 
 ## November 2026
 
