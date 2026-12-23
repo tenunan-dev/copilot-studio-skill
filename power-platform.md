@@ -44,6 +44,10 @@ Docs: https://learn.microsoft.com/en-us/power-platform/alm/basics-alm
 - Avoid installing unnecessary Dynamics 365 apps in environments to prevent dependency complications.
 - Source control integration (Power Platform CLI / pac, GitHub/Azure DevOps export of solution source) for pro-dev ALM.
 
+## Release planning
+
+The per-wave Power Platform release plan pages (e.g., “2026 release wave 1 planned features”) are archived as of October 2026 and no longer maintained; use the unified Microsoft roadmap for current roadmap information. Weekly release notes for shipped versions: Power Apps and Power Automate at https://learn.microsoft.com/en-us/power-platform/released-versions/ , Dataverse at https://learn.microsoft.com/en-us/dynamics365/released-versions/microsoft-dataverse .
+
 ## Power Pages
 
 Low-code, secure, external-facing websites: design, configure, and publish data-driven sites that work across browsers and devices; authentication options (Entra ID, Microsoft account, local, B2C); backed by Dataverse; pro-developer extensibility with VS Code and Liquid templates. Docs: https://learn.microsoft.com/en-us/power-pages/introduction

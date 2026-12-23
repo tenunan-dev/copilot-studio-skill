@@ -6,6 +6,8 @@ Distilled from Microsoft Learn (November 2026). Overview: https://learn.microsof
 
 Dataverse is the secure, cloud-based data platform that stores and manages data used by business applications across Power Platform (Power Apps, Power Automate, Copilot Studio, Power BI, Power Pages) and Dynamics 365. Data lives in **tables**; metadata and data are both in the cloud. Dataverse for Teams (lightweight, included with Teams) is deprecated in favor of full environments.
 
+2026 platform highlights: restore deleted records within a specified timeframe (GA Apr 2026); Dataverse SDK for Python for building agentic flows (GA Jun 2026); Dataverse agent users with Microsoft Entra agent identity (GA Aug 2026); improved Dataverse MCP server tools (GA Jun 2026); Work IQ integration to chat and reason over Dataverse business data in Microsoft 365 Copilot (preview Jun 2026). From February 6, 2026 the Dataverse release schedule page uses a simplified version-cadence format instead of a geo-based table. Weekly release notes: https://learn.microsoft.com/en-us/dynamics365/released-versions/microsoft-dataverse
+
 ## Structure and terminology
 
 - **Table** = set of rows (formerly records) and columns (formerly fields/attributes). Columns are typed (name, age, lookup, choice, currency, file, etc.).

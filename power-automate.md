@@ -36,6 +36,7 @@ Approval flows (start-and-wait-approval) with Microsoft Approvals unify human-in
 - Conditions, loops (apply to each), switch, scope/terminate for error handling (configure run-after), expressions (Workflow Definition Language functions).
 - Templates library for common scenarios.
 - Process Mining (Power Automate Process Mining) analyzes and visualizes actual processes from system logs to find automation opportunities.
+- 2026 desktop-flow highlights (GA unless noted): version control for desktop flows, compare flow versions, subflow test suite, PGP encrypt/decrypt actions, admin-level application automation in unattended runs, process intelligence experience with custom KPIs, export of object-centric process mining data to Fabric semantic models; previews include scheduling desktop flows directly, flow chart view, connecting to local AI models, and running Python scripts with current Python versions.
 - Approvals; Adaptive Cards in Teams; Robotic process automation for attended/unattended scenarios.
 
 ## Governance notes
