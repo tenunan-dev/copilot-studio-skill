@@ -133,4 +133,5 @@ Support files in this directory:
 - `dataverse.md` — Dataverse tables, logic, security, integration, developer APIs.
 - `power-automate.md` — cloud flows, desktop flows (RPA), generative actions, Copilot in flows.
 - `vscode-extension.md` — VS Code tooling: Copilot Studio extension (clone/edit/sync agents), Power Platform Tools (pac CLI for Dataverse ALM), Dataverse MCP with GitHub Copilot.
+- `sharepoint.md` — SharePoint in the agent ecosystem: fundamentals (especially **SharePoint lists**), Graph/REST developer APIs, SharePoint as a Copilot Studio knowledge source, Copilot in SharePoint, and learning paths.
 - `changelog-2026.md` — snapshot of notable changes recorded from the official What's New pages and weekly product release notes (June–December 2026, covering Copilot Studio plus the Power Platform suite: Power Apps, Power Automate, Dataverse, Power Pages, AI Builder).
