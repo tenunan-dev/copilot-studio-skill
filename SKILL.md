@@ -48,7 +48,7 @@ Event triggers (preview) run agents autonomously on SharePoint events, incoming 
 
 ## Models
 
-Standard harness default: GPT-5.5 Chat; Claude Opus 4.8 GA; GPT-5.3 Chat preview. Copilot harness: model dropdown, experimental models, external models possible (may process data outside your geography). Agents can stay on their current model up to 30 days after a default-model upgrade.
+Standard harness default: GPT-5.5 Chat; Claude Opus 4.8 GA; GPT-5.3 Chat preview. Copilot harness: model dropdown with a multi-provider catalog (as of Dec 2026: GPT-6 family — GPT-6.3 Astra GA Dec 16, 2026, GPT-6.2 Astra/Sol, GPT-6 Astra/Luna/Sol, GPT-6.1 Terra, GPT-5.6 Terra; Anthropic Claude Fable 5.2/5.1/5, Claude Haiku 5.5, Claude Opus 5.5/5), experimental models, external models possible (may process data outside your geography). Claude Opus 4.8 and GPT-6 Sol retire February 15, 2027. Agents can stay on their current model up to 30 days after a default-model upgrade. Check the model availability page for the current list: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability
 
 ## Governance, security, billing
 
@@ -119,6 +119,10 @@ Copilot Studio evolves rapidly (harnesses, credits, preview→GA transitions). F
 - Power Platform Tools VS Code extension: https://learn.microsoft.com/en-us/power-platform/developer/howto/install-vs-code-extension
 - Power Platform developer tools: https://learn.microsoft.com/en-us/power-platform/developer/tools
 - Dataverse MCP with GitHub Copilot in VS Code: https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp-vscode
+- Model availability (Microsoft Copilot harness): https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability
+- Customer Conversation harness overview: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview-customer-conversation
+- Power Platform deprecations: https://learn.microsoft.com/en-us/power-platform/important-changes-coming
+- Hands-on labs: https://microsoft.github.io/mcs-labs/ ; certification: AI Agent Builder Associate (AB-620), https://learn.microsoft.com/en-us/credentials/certifications/ai-agent-builder-associate/
 
 Support files in this directory:
 - `concepts.md` — deeper detail on harnesses, tools, knowledge, channels, triggers, models.

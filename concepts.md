@@ -18,7 +18,7 @@ A harness is the runtime between your design and the language model: it decides 
 
 Example fits: accounts payable (read invoices, match POs, route exceptions) → Microsoft Copilot harness; website chat agent with a phone number and human escalation → Customer Conversation harness; internal help desk answering common questions → standard harness.
 
-The Customer Conversation harness is **generally available** (announced in the November 2026 What's New; previously preview since October 2026). Customer Conversation agents consume Copilot Credits based on conversation complexity and modality (digital, GenAI voice, premium voice).
+The Customer Conversation harness is **generally available** (announced in the November 2026 What's New; previously preview since October 2026). Customer Conversation agents consume Copilot Credits based on conversation complexity and modality (digital, GenAI voice, premium voice). An agent on this harness is called a **Customer Assist Agent**; authoring uses a tab-based surface (Build, Preview, Evaluate, Deploy, Monitor) with a primary agent plus sub-agents (shared configuration/ALM) and connected agents (independent, e.g., Azure AI Foundry hosted). Prebuilt contact-center tools include **Escalate** (to Teams Phone, email, or a live agent) and **Biometric Authentication** (caller authentication); the **Microsoft IQ** section connects the agent to **Foundry IQ** (permission-aware, cited answers from organizational data). End-user sign-in isn't supported in Voice conversations, so knowledge sources requiring end-user credentials work only for Chat. Overview: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview-customer-conversation
 
 ## Agents
 
@@ -77,8 +77,8 @@ https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/aut
 
 ## Models
 
-- Standard harness default: GPT-5.5 Chat. Also GA: Claude Opus 4.8. Preview: GPT-5.3 Chat.
-- Copilot harness: model dropdown; experimental models for early evaluation; external models available (may require data processing/storage outside your organization's geographic boundaries).
+- Standard harness default: GPT-5.5 Chat. Also GA: Claude Opus 4.8 (retiring February 15, 2027). Preview: GPT-5.3 Chat.
+- Copilot harness: model dropdown with a multi-provider catalog (GPT-6 family: GPT-6.3 Astra GA Dec 16 2026, GPT-6.2 Astra/Sol, GPT-6 Astra/Luna/Sol, GPT-6.1 Terra, GPT-5.6 Terra; Anthropic: Claude Fable 5.2/5.1/5, Claude Haiku 5.5, Claude Opus 5.5/5); experimental models for early evaluation; external models available (may require data processing/storage outside your organization's geographic boundaries). Claude Opus 4.8 and GPT-6 Sol retire February 15, 2027. Current list: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability
 - Model retirement: keep your agent on the current model up to 30 days after Copilot Studio upgrades the default.
 
 ## Analytics and evaluations

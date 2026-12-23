@@ -20,7 +20,7 @@ Approval flows (start-and-wait-approval) with Microsoft Approvals unify human-in
 
 ## Copilot and AI in Power Automate
 
-- Copilot in Power Automate helps describe a flow and get it built, edit with natural language.
+- ~~Copilot in the flow designer~~ **retired November 30, 2026**: the Copilot pane in the cloud flow/agent flow designer and “Describe it to design it” (create a flow from a description) are retired for all customers. For natural-language flow building, use the Power Automate plugin in an approved AI assistant (e.g., GitHub Copilot), or edit flows directly in the designer / start from templates.
 - Generative actions (preview) let the flow reason about intent and synthesize a plan of actions instead of hard-coding steps.
 - AI Builder adds AI steps to flows (document processing, sentiment, prediction, extraction).
 
@@ -40,6 +40,8 @@ Approval flows (start-and-wait-approval) with Microsoft Approvals unify human-in
 - Approvals; Adaptive Cards in Teams; Robotic process automation for attended/unattended scenarios.
 
 ## Governance notes
+
+- Power Platform data export (preview) in the admin center is deprecated: inventory data export ended December 1, 2026 — use the Power Platform inventory API instead (usage/environment exports continue, later retirement with notice).
 
 - Desktop flow governance controls (registry keys) influence storage location/behavior of recordings.
 - DLP data policies classify connectors (business/non-business) and can block connectors per environment, restricting what flows (and Copilot Studio agents) may call.
