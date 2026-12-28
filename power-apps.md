@@ -29,6 +29,7 @@ Channels/behaviors: model-driven apps require Dataverse; canvas apps can use hun
 - **Controls**: galleries (data rows), forms (create/edit/view), screens, formulas.
 - **Power Fx** everywhere in canvas apps (Excel-like formulas; e.g., Filter, Patch, Navigate, OnSelect).
 - **Copilot in Power Apps**: describe the app you want and AI designs it; make edits, add automation, and write code with Copilot.
+- **Retired Copilot features** (Power Platform deprecations page): "Create descriptions using AI" for canvas and model-driven apps (Nov 30, 2026), Power Apps Ideas / "Create a formula" / formula generation from comments and "Rename controls with Copilot" (Dec 11, 2026), copresence in plans and record-level copresence in model-driven apps (Nov 30, 2026), and cross-environment comment import/export in component designers (after Jan 11, 2027). "Explain this formula/selection" remain available. https://learn.microsoft.com/en-us/power-platform/important-changes-coming
 - **Model-driven components**: forms, views, charts, dashboards, business process flows (model-driven only), sitemap.
 - **Sharing**: share canvas apps with Entra groups; model-driven security is governed by Dataverse security roles (see `dataverse.md`).
 - **Solutions**: apps live in environments; add canvas apps and cloud flows to solutions for ALM (managed/unmanaged, pipelines).

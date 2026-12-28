@@ -30,7 +30,7 @@ Central administration: environments (create/manage), Dataverse analytics, secur
 Docs: https://learn.microsoft.com/en-us/power-platform/admin/environments-overview
 
 - Containers for apps, flows, data (Dataverse), and agents; each tenant gets a **default environment**. Types: **Production**, **Sandbox** (for dev/test, supports copy/reset), **Developer** (for the Power Apps Developer Plan), **Trial**, and managed environment variants.
-- Deprecated: **Dataverse for Teams environments** (lightweight with Teams) and **unmanaged developer environments**; new guidance is to use sandbox/managed developer environments.
+- Deprecated: **Dataverse for Teams environments** (creation ended Nov 15, 2026; unupgraded environments suspended Sept 15, 2027, deleted from Oct 30, 2027 — upgrade to full Dataverse) and **unmanaged developer environments**; new guidance is to use sandbox/managed developer environments.
 - **Managed environments**: a suite of premium admin capabilities (group policies, sharing limits, usage insights, DLP enforcement at scale, solution checker enforcement) usable with any environment type. Docs: https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-overview
 - Environment groups for bulk governance.
 - Data policies (DLP) classify connectors as business/non-business and can block connectors per environment; this also restricts Copilot Studio agent tools and knowledge sources.
@@ -46,7 +46,7 @@ Docs: https://learn.microsoft.com/en-us/power-platform/alm/basics-alm
 
 ## Release planning
 
-The per-wave Power Platform release plan pages (e.g., “2026 release wave 1 planned features”) are archived as of October 2026 and no longer maintained; use the unified Microsoft roadmap for current roadmap information. Weekly release notes for shipped versions: Power Apps and Power Automate at https://learn.microsoft.com/en-us/power-platform/released-versions/ , Dataverse at https://learn.microsoft.com/en-us/dynamics365/released-versions/microsoft-dataverse .
+The per-wave Power Platform release plan pages (e.g., "2026 release wave 1 planned features") are archived as of October 2026 and no longer maintained; use the unified Microsoft roadmap for current roadmap information. Weekly release notes for shipped versions: Power Apps and Power Automate at https://learn.microsoft.com/en-us/power-platform/released-versions/ , Dataverse at https://learn.microsoft.com/en-us/dynamics365/released-versions/microsoft-dataverse .
 
 ## Power Pages
 
