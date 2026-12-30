@@ -51,6 +51,22 @@ The Customer Conversation harness is **generally available** (announced in the N
 
 Tools in an agent vs Microsoft 365 Copilot plugin: tools belong to one agent and its orchestration decides when they run (maker-managed, Power Platform data policies); a plugin packages skills + tools (MCP servers) + agents for use directly in Copilot experiences (admin-managed in Microsoft 365 admin center).
 
+### Custom REST connectors and MCP servers
+
+Two practical ways to give an agent an external API as a tool:
+
+**Custom connector (OpenAPI 2.0 / Swagger)** — best when the API has a small, well-named set of REST operations.
+- Import **OpenAPI 2.0 only**, under 1 MB. `securityDefinitions` with `type: apiKey`, `in: header` and a header name (for example `x-api-key`) pre-fills the Security page, so the connection wizard can use API Key auth instead of OAuth.
+- Generative orchestration selects actions from their **summary and description** and fills parameters from their descriptions — write action descriptions that say when to use each action, and give parameters clear `description` / `x-ms-summary` text, enums, and bounds. Copilot then reads action results reliably when responses declare real schemas (including field descriptions) rather than a bare `object`.
+- Model list endpoints as arrays of objects and wrap paging (`limit`/`offset`) explicitly; include a "list" action and a "get by id" action where relevant so the agent can go from search hit to full record.
+- Re-importing a connector updates the action schema, but existing connections may need to be recreated or re-authenticated to pick up new operations.
+
+**MCP server (MCP wizard)** — best when the API already exposes tools over the Model Context Protocol and the agent should choose among them.
+- Tools → Add a tool → New tool → Model Context Protocol. **Streamable HTTP only** (legacy SSE transport is not accepted).
+- Auth is OAuth 2.0: **Dynamic discovery** if the server supports DCR, or **Manual** where you supply a client id/secret and register the callback URL Microsoft shows after you click Create. API keys are not the MCP wizard's auth model, even if the same service accepts API keys over REST.
+- MCP in Copilot Studio rides on Power Platform connectors, so **DLP policies apply** and can block the server regardless of OAuth.
+- Streamable HTTP responses can be `text/event-stream` SSE frames; a Power Platform custom connector expects JSON bodies, so don't wrap an SSE MCP endpoint as a generic JSON-RPC REST action — use the MCP wizard for MCP or expose explicit REST actions for the custom connector.
+
 ## Knowledge
 
 Add from the Build tab (agent level) or via generative answers node (topic level, standard harness). Uploaded files: PDF, Word, Excel, PowerPoint. Featured sources: public websites, SharePoint, OneDrive for Business, Salesforce, ServiceNow, Azure SQL. Advanced: Azure DevOps Wiki, Azure DevOps Work Items, Bing Custom Search, Custom Connector, Enterprise websites, Confluence. Also: Dataverse tables (with preview unstructured reasoning over Multiline Text and File columns), Copilot connectors (non-Microsoft data indexed for Copilot), Jira. Attachments in a conversation are end-user files, not knowledge sources (maker-defined grounding). SharePoint tip: document titles are a selection signal, so use clear descriptive titles. Work IQ (GA Oct 2026, on by default for new Copilot-harness agents) grounds responses in real-time org context: files, emails, meetings, chats, Business Applications; write operations enabled by default subject to org policy. Fabric IQ (preview) grounds in Microsoft Fabric semantic models.

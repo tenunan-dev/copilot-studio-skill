@@ -36,6 +36,8 @@ Core facts as of the December 2026 documentation. Copilot Studio moved from a to
 
 Agent tools: prebuilt/custom Power Platform connectors, agent flows, prompts (basic/standard/premium tiers), REST APIs, MCP servers, connected agents (other Copilot Studio agents, Microsoft Foundry agents, Microsoft 365 Agents SDK agents, A2A agents preview). Generative orchestration is on by default (agent picks the tool/topic/knowledge); topics can also call tools explicitly.
 
+For custom REST connectors (OpenAPI 2.0 import, API Key auth, action/field descriptions and response schemas) and the MCP wizard (Streamable HTTP + OAuth 2.0), see "Custom REST connectors and MCP servers" in `concepts.md`.
+
 Knowledge sources: uploaded files (PDF/Word/Excel/PowerPoint), public websites, SharePoint, OneDrive for Business, Dataverse tables, Azure SQL, ServiceNow, Salesforce, Confluence, Jira, Azure DevOps (wiki/work items), Bing Custom Search, Enterprise websites, Copilot connectors (non-Microsoft data indexed for Copilot), Work IQ (real-time grounding in files/email/meetings/chats, GA and on by default for new Copilot-harness agents), Fabric IQ (preview, Microsoft Fabric semantic models).
 
 ## Publishing and channels
